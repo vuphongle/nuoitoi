@@ -1,6 +1,14 @@
-# nuoitoi
+# Lì Xì Thật Thà
 
-Full-stack application repository containing the Next.js frontend and the NestJS API in one source repository.
+A playful take on *lì xì*, the Vietnamese tradition of giving lucky money at Tết.
+Visitors browse a festive dashboard, choose a recipient and open their QR code
+to send a gift through a banking app. Admins manage the recipient list and review feedback.
+
+## How it works
+
+- The [Next.js interface](https://github.com/vuphongle/nuoitoi/tree/main/components/lixi) shows the dashboard and a carousel of recipients.
+- A [Next.js route](https://github.com/vuphongle/nuoitoi/blob/main/app/api/public/lixi-sessions/route.ts) forwards requests from the browser to the NestJS API.
+- The [NestJS module](https://github.com/vuphongle/nuoitoi/tree/main/backend/src/modules/modules-api/lixi-session) uses Prisma to fetch the public list from PostgreSQL in display order. Separate admin routes handle edits.
 
 ## Repository layout
 
